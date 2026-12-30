@@ -11,8 +11,7 @@
 
 ![The calendar in Postaluma, with a month of planned posts](https://raw.githubusercontent.com/postaluma/.github/main/profile/calendar.jpg)
 
-**Works today:** [Bluesky](https://postaluma.com/networks/bluesky), [Mastodon](https://postaluma.com/networks/mastodon), [Telegram](https://postaluma.com/networks/telegram), [Discord](https://postaluma.com/networks/discord), [WordPress](https://postaluma.com/networks/wordpress), [Ghost](https://postaluma.com/networks/ghost) and [Dev.to](https://postaluma.com/networks/devto).
-**Coming soon:** Instagram, TikTok, YouTube, Facebook and Threads.
+**Networks:** [Bluesky](https://postaluma.com/networks/bluesky), [Mastodon](https://postaluma.com/networks/mastodon), [Telegram](https://postaluma.com/networks/telegram), [Discord](https://postaluma.com/networks/discord), [WordPress](https://postaluma.com/networks/wordpress), [Ghost](https://postaluma.com/networks/ghost), [Dev.to](https://postaluma.com/networks/devto) and [more](https://postaluma.com/networks).
 
 ## Build with it
 
@@ -20,6 +19,7 @@
 | --- | --- |
 | [social-media-mcp](https://github.com/postaluma/social-media-mcp) | Plan posts from Claude, ChatGPT, Claude Code, Cursor and other AI assistants |
 | [social-media-api](https://github.com/postaluma/social-media-api) | Plan and publish posts from your own code, with examples for curl, Node.js, Python and GitHub Actions |
+| [postaluma-node](https://github.com/postaluma/postaluma-node) | The package for Node.js and your terminal: `npx postaluma` |
 | [n8n-nodes-postaluma](https://github.com/postaluma/n8n-nodes-postaluma) | A node for n8n |
 
 ## Links
